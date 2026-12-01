@@ -1,0 +1,11 @@
+{
+  "name": "@web-platform/tooling",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./tsconfig/base": "./tsconfig.base.json",
+    "./tsconfig/app": "./tsconfig.app.json",
+    "./tsconfig/lib": "./tsconfig.lib.json"
+  }
+}

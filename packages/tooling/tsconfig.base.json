@@ -1,0 +1,54 @@
+{
+	"compilerOptions": {
+		/* Language and type checking */
+		"target": "es2025",
+		"strict": true,
+		"noImplicitAny": true,
+		"noImplicitThis": true,
+		"strictNullChecks": true,
+		"strictFunctionTypes": true,
+		"strictBindCallApply": true,
+		"strictPropertyInitialization": true,
+		"useUnknownInCatchVariables": true,
+		"noImplicitOverride": true,
+		"noImplicitReturns": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedIndexedAccess": true,
+		"exactOptionalPropertyTypes": true,
+		"noPropertyAccessFromIndexSignature": true,
+
+		/* Modules */
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "verbatimModuleSyntax": true,
+        "isolatedModules": true,
+        "isolatedDeclarations": true,
+
+        /* Safety */
+        "forceConsistentCasingInFileNames": true,
+        "allowUnreachableCode": false,
+        "allowUnusedLabels": false,
+
+        /* Interop */
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+
+        /* Library checking */
+        "skipLibCheck": false,
+
+        /* JavaScript */
+        "allowJs": false,
+        "checkJs": false,
+
+        /* Emit */
+        "noEmit": true,
+
+        /* Strict rules */
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        // "allowUnusedLabels": false,
+        "noUncheckedSideEffectImports": true,
+        // "nofallthroughCasesInSwitch": true,
+
+	}
+}

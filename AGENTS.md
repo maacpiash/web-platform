@@ -26,7 +26,8 @@ This repository uses **Bun Workspaces**.
 │
 ├── packages/
 │   ├── design-system/                  # CSS styles, CSS tokens, icons, and other style-related artefacts
-│   └── utils/                          # commonly used utility functions in Typescript
+│   ├── utils/                          # commonly used utility functions in Typescript
+│   └── tooling/                        # shared development and build configuration, such as tsconfig bases
 │
 ├── docs/
 │   ├── agents/                         # task-specific guidance for AI coding agents
