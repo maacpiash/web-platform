@@ -2,9 +2,9 @@
 
 **Branch**: `[###-feature-name]` | **Date**: [DATE] | **Spec**: [link]
 
-**Input**: Feature specification from `/specs/[###-feature-name]/spec.md`
+**Input**: Feature specification from `/docs/specs/[###-feature-name]/0-spec.md`
 
-**Note**: This template is filled in by the `/speckit.plan` command; its definition describes the execution workflow.
+**Note**: This template is filled in by the `/sdd-plan` command; its definition describes the execution workflow.
 
 ## Summary
 
@@ -47,13 +47,13 @@
 ### Documentation (this feature)
 
 ```text
-specs/[###-feature]/
-├── plan.md              # This file (/speckit.plan command output)
-├── research.md          # Phase 0 output (/speckit.plan command)
-├── data-model.md        # Phase 1 output (/speckit.plan command)
-├── quickstart.md        # Phase 1 output (/speckit.plan command)
-├── contracts/           # Phase 1 output (/speckit.plan command)
-└── tasks.md             # Phase 2 output (/speckit.tasks command - NOT created by /speckit.plan)
+docs/specs/[###-feature]/
+├── 1-plan.md            # This file (/sdd-plan command output)
+├── research.md          # Phase 0 output (/sdd-plan command)
+├── data-model.md        # Phase 1 output (/sdd-plan command)
+├── quickstart.md        # Phase 1 output (/sdd-plan command)
+├── contracts/           # Phase 1 output (/sdd-plan command)
+└── 2-tasks.md           # Phase 2 output (/sdd-tasks command - NOT created by /sdd-plan)
 ```
 
 ### Source Code (repository root)

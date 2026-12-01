@@ -181,3 +181,8 @@ dist
 
 # End of https://www.toptal.com/developers/gitignore/api/astro,node,macos
 
+### AI agents ###
+# .claude is a symlink to .agents, so this is where local settings really live
+.agents/settings.local.json
+# Local pointer to the current feature, written by the sdd-specify skill
+.agents/feature.json

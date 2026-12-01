@@ -19,6 +19,7 @@ This repository uses **Bun Workspaces**.
 
 ```sh
 .
+├── .agents/                            # AI agent skills (.claude is a symlink to this folder)
 ├── apps/
 │   ├── public-static/                  # Personal dev portfolio, developed with Astro
 │   └── technical-date/                 # Personal blog, developed with Solid.js
@@ -31,7 +32,8 @@ This repository uses **Bun Workspaces**.
 │   ├── agents/                         # task-specific guidance for AI coding agents
 │   ├── api/                            # API contracts in YAML format
 │   ├── decisions/                      # architectural decisions in Markdown ADR format
-│   └── domain/                         # domain-specific knowledge
+│   ├── domain/                         # domain-specific knowledge
+│   └── specs/                          # feature specifications, plans, and tasks
 ├── scripts/
 ├── ARCHITECTURE.md
 └── AGENTS.md
@@ -60,6 +62,7 @@ Read the relevant file before starting work of that kind:
 | adding or upgrading a dependency                 | [docs/agents/dependencies.md](docs/agents/dependencies.md)   |
 | writing tests or adding components / user flows  | [docs/agents/testing.md](docs/agents/testing.md)             |
 | committing or opening a pull request             | [docs/agents/commits.md](docs/agents/commits.md)             |
+| writing or implementing a feature specification  | [docs/agents/sdd.md](docs/agents/sdd.md)                     |
 
 ## When Making Changes
 
